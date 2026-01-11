@@ -5,6 +5,12 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  // Base for GitHub Pages — repository name path (e.g. /websys/)
+  base: "/websys/",
+  // Output to `build/` so `gh-pages -d build` works as you requested
+  build: {
+    outDir: "build",
+  },
   server: {
     host: "::",
     port: 8080,
